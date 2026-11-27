@@ -1,0 +1,233 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "test_drivers": [
+    "p050",
+    "p051",
+    "p061",
+    "p064"
+  ],
+  "prompts": {
+    "v1": {
+      "n_images": 37,
+      "n_failed": 0,
+      "binary_distracted": {
+        "recall": {
+          "value": 0.889,
+          "n": 27,
+          "ci95": [
+            0.719,
+            0.961
+          ]
+        },
+        "precision": {
+          "value": 0.923,
+          "n": 26,
+          "ci95": [
+            0.759,
+            0.979
+          ]
+        },
+        "specificity": {
+          "value": 0.8,
+          "n": 10,
+          "ci95": [
+            0.49,
+            0.943
+          ]
+        },
+        "f1": 0.906,
+        "baseline_always_distracted_accuracy": 0.73
+      },
+      "ten_class": {
+        "accuracy": {
+          "value": 0.676,
+          "n": 37,
+          "ci95": [
+            0.515,
+            0.804
+          ]
+        },
+        "macro_f1": 0.645,
+        "recall_per_class": {
+          "safe_driving": 0.8,
+          "texting_right": 0.333,
+          "phone_right": 1.0,
+          "texting_left": 0.333,
+          "phone_left": 0.333,
+          "operating_radio": 1.0,
+          "drinking": 1.0,
+          "reaching_behind": 0.333,
+          "hair_and_makeup": 1.0,
+          "talking_to_passenger": 0.333
+        }
+      },
+      "risk_group": {
+        "accuracy": {
+          "value": 0.865,
+          "n": 37,
+          "ci95": [
+            0.72,
+            0.941
+          ]
+        },
+        "macro_f1": 0.863,
+        "recall_per_class": {
+          "other_distraction": 0.8,
+          "phone_use": 1.0,
+          "safe": 0.8
+        }
+      },
+      "left_right_swaps": 5,
+      "selective_accuracy": [
+        {
+          "threshold": 0.0,
+          "coverage": 1.0,
+          "accuracy": 0.676
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 1.0,
+          "accuracy": 0.676
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 1.0,
+          "accuracy": 0.676
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 1.0,
+          "accuracy": 0.676
+        },
+        {
+          "threshold": 0.95,
+          "coverage": 1.0,
+          "accuracy": 0.676
+        }
+      ],
+      "mean_confidence": {
+        "correct": 0.974,
+        "wrong": 0.962
+      },
+      "latency_s": {
+        "p50": 1.37,
+        "p95": 1.96
+      },
+      "tokens_per_image": {
+        "input": 1241,
+        "output": 46
+      }
+    },
+    "v2": {
+      "n_images": 37,
+      "n_failed": 0,
+      "binary_distracted": {
+        "recall": {
+          "value": 0.852,
+          "n": 27,
+          "ci95": [
+            0.675,
+            0.941
+          ]
+        },
+        "precision": {
+          "value": 0.958,
+          "n": 24,
+          "ci95": [
+            0.798,
+            0.993
+          ]
+        },
+        "specificity": {
+          "value": 0.9,
+          "n": 10,
+          "ci95": [
+            0.596,
+            0.982
+          ]
+        },
+        "f1": 0.902,
+        "baseline_always_distracted_accuracy": 0.73
+      },
+      "ten_class": {
+        "accuracy": {
+          "value": 0.703,
+          "n": 37,
+          "ci95": [
+            0.542,
+            0.825
+          ]
+        },
+        "macro_f1": 0.63,
+        "recall_per_class": {
+          "safe_driving": 0.9,
+          "texting_right": 1.0,
+          "phone_right": 1.0,
+          "texting_left": 0.0,
+          "phone_left": 0.333,
+          "operating_radio": 1.0,
+          "drinking": 1.0,
+          "reaching_behind": 0.333,
+          "hair_and_makeup": 0.667,
+          "talking_to_passenger": 0.333
+        }
+      },
+      "risk_group": {
+        "accuracy": {
+          "value": 0.838,
+          "n": 37,
+          "ci95": [
+            0.689,
+            0.923
+          ]
+        },
+        "macro_f1": 0.837,
+        "recall_per_class": {
+          "other_distraction": 0.667,
+          "phone_use": 1.0,
+          "safe": 0.9
+        }
+      },
+      "left_right_swaps": 5,
+      "selective_accuracy": [
+        {
+          "threshold": 0.0,
+          "coverage": 1.0,
+          "accuracy": 0.703
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 1.0,
+          "accuracy": 0.703
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 1.0,
+          "accuracy": 0.703
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 1.0,
+          "accuracy": 0.703
+        },
+        {
+          "threshold": 0.95,
+          "coverage": 1.0,
+          "accuracy": 0.703
+        }
+      ],
+      "mean_confidence": {
+        "correct": 0.971,
+        "wrong": 0.974
+      },
+      "latency_s": {
+        "p50": 0.92,
+        "p95": 1.26
+      },
+      "tokens_per_image": {
+        "input": 1356,
+        "output": 46
+      }
+    }
+  }
+}

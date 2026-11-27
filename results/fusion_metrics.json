@@ -1,0 +1,297 @@
+{
+  "event_level": {
+    "n_events": 2000,
+    "risky_rate": 0.117,
+    "vision_pool_size": 37,
+    "threshold": 0.8942686973776912,
+    "detectors": [
+      {
+        "detector": "vision only (p >= 0.5)",
+        "precision": 0.242,
+        "recall": 0.811,
+        "f1": 0.373,
+        "alerts": 780,
+        "false_alerts_per_1k_events": 296.0
+      },
+      {
+        "detector": "telematics only (< -0.4 g)",
+        "precision": 0.255,
+        "recall": 0.824,
+        "f1": 0.389,
+        "alerts": 753,
+        "false_alerts_per_1k_events": 280.0
+      },
+      {
+        "detector": "AND rule",
+        "precision": 0.469,
+        "recall": 0.687,
+        "f1": 0.557,
+        "alerts": 341,
+        "false_alerts_per_1k_events": 91.0
+      },
+      {
+        "detector": "OR rule",
+        "precision": 0.185,
+        "recall": 0.948,
+        "f1": 0.31,
+        "alerts": 1192,
+        "false_alerts_per_1k_events": 486.0
+      },
+      {
+        "detector": "learned fusion (p >= 0.5)",
+        "precision": 0.62,
+        "recall": 0.953,
+        "f1": 0.751,
+        "alerts": 358,
+        "false_alerts_per_1k_events": 68.0
+      },
+      {
+        "detector": "learned fusion @ precision >= 0.8",
+        "precision": 0.801,
+        "recall": 0.777,
+        "f1": 0.789,
+        "alerts": 226,
+        "false_alerts_per_1k_events": 22.0
+      }
+    ],
+    "standardised_coefficients": {
+      "p_distracted": 1.25,
+      "min_accel_g": -1.58,
+      "speed_drop_kmh": -2.9,
+      "jerk_max_g_s": -4.16,
+      "decel_duration_s": 4.16
+    }
+  },
+  "timeline": {
+    "scenario": [
+      [
+        "pothole",
+        4.0
+      ],
+      [
+        "harsh_brake",
+        11.5
+      ],
+      [
+        "speed_bump",
+        7.5
+      ],
+      [
+        "harsh_brake",
+        16.5
+      ]
+    ],
+    "applied_clock_correction_s": 4.0,
+    "brakes": [
+      {
+        "time_s": 4.0,
+        "min_accel_g": -0.69,
+        "speed_drop_kmh": 2.4,
+        "type": "jolt"
+      },
+      {
+        "time_s": 7.5,
+        "min_accel_g": -0.43,
+        "speed_drop_kmh": 5.3,
+        "type": "jolt"
+      },
+      {
+        "time_s": 10.9,
+        "min_accel_g": -0.65,
+        "speed_drop_kmh": 37.8,
+        "type": "harsh_brake"
+      },
+      {
+        "time_s": 15.9,
+        "min_accel_g": -0.64,
+        "speed_drop_kmh": 29.9,
+        "type": "harsh_brake"
+      }
+    ],
+    "events": [
+      {
+        "start_s": 2.0,
+        "end_s": 6.0,
+        "event": "distraction_no_incident",
+        "priority": "low",
+        "action": "aggregate into driver risk score"
+      },
+      {
+        "start_s": 4.0,
+        "end_s": 4.0,
+        "event": "road_jolt",
+        "priority": "none",
+        "action": "suppress alert; geotag as road hazard"
+      },
+      {
+        "start_s": 7.5,
+        "end_s": 7.5,
+        "event": "road_jolt",
+        "priority": "none",
+        "action": "suppress alert; geotag as road hazard"
+      },
+      {
+        "start_s": 9.0,
+        "end_s": 13.0,
+        "event": "distracted_near_miss",
+        "priority": "high",
+        "action": "coaching: review clip with driver"
+      },
+      {
+        "start_s": 15.9,
+        "end_s": 15.9,
+        "event": "harsh_brake_attentive",
+        "priority": "medium",
+        "action": "retain clip: likely third-party cause / exoneration"
+      }
+    ],
+    "correct_attribution_for_clock_error_s": [
+      -0.5,
+      4.0
+    ],
+    "clock_error_sweep": [
+      {
+        "clock_error_s": -4.0,
+        "correct": false,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 1
+      },
+      {
+        "clock_error_s": -3.5,
+        "correct": false,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 1
+      },
+      {
+        "clock_error_s": -3.0,
+        "correct": false,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 1
+      },
+      {
+        "clock_error_s": -2.5,
+        "correct": true,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 0
+      },
+      {
+        "clock_error_s": -2.0,
+        "correct": true,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 0
+      },
+      {
+        "clock_error_s": -1.5,
+        "correct": false,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 1
+      },
+      {
+        "clock_error_s": -1.0,
+        "correct": false,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 1
+      },
+      {
+        "clock_error_s": -0.5,
+        "correct": true,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 0
+      },
+      {
+        "clock_error_s": 0.0,
+        "correct": true,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 0
+      },
+      {
+        "clock_error_s": 0.5,
+        "correct": true,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 0
+      },
+      {
+        "clock_error_s": 1.0,
+        "correct": true,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 0
+      },
+      {
+        "clock_error_s": 1.5,
+        "correct": true,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 0
+      },
+      {
+        "clock_error_s": 2.0,
+        "correct": true,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 0
+      },
+      {
+        "clock_error_s": 2.5,
+        "correct": true,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 0
+      },
+      {
+        "clock_error_s": 3.0,
+        "correct": true,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 0
+      },
+      {
+        "clock_error_s": 3.5,
+        "correct": true,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 0
+      },
+      {
+        "clock_error_s": 4.0,
+        "correct": true,
+        "near_misses_missed": 0,
+        "attentive_brakes_blamed": 0
+      },
+      {
+        "clock_error_s": 4.5,
+        "correct": false,
+        "near_misses_missed": 1,
+        "attentive_brakes_blamed": 0
+      },
+      {
+        "clock_error_s": 5.0,
+        "correct": false,
+        "near_misses_missed": 1,
+        "attentive_brakes_blamed": 0
+      },
+      {
+        "clock_error_s": 5.5,
+        "correct": false,
+        "near_misses_missed": 1,
+        "attentive_brakes_blamed": 0
+      },
+      {
+        "clock_error_s": 6.0,
+        "correct": false,
+        "near_misses_missed": 1,
+        "attentive_brakes_blamed": 0
+      }
+    ]
+  },
+  "economics": {
+    "measured_input_tokens_per_second": {
+      "per_frame_image": 1356,
+      "native_video": 78.2
+    },
+    "assumptions": {
+      "driving_hours_per_day": 8,
+      "telematics_triggers_per_day": 20,
+      "clip_seconds": 10
+    },
+    "input_tokens_per_vehicle_day": {
+      "continuous, per-frame images @1 fps": 39052800,
+      "continuous, native video": 2252800,
+      "telematics-triggered clips, native video": 15644
+    }
+  }
+}

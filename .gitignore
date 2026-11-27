@@ -1,0 +1,13 @@
+# secrets
+.env
+
+# State Farm images are under Kaggle competition rules: not redistributable
+data/
+
+# derived media and API response cache
+.cache/
+
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/

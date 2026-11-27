@@ -1,0 +1,6 @@
+start_s,end_s,event,priority,action
+2.0,6.0,distraction_no_incident,low,aggregate into driver risk score
+4.0,4.0,road_jolt,none,suppress alert; geotag as road hazard
+7.5,7.5,road_jolt,none,suppress alert; geotag as road hazard
+9.0,13.0,distracted_near_miss,high,coaching: review clip with driver
+15.9,15.9,harsh_brake_attentive,medium,retain clip: likely third-party cause / exoneration

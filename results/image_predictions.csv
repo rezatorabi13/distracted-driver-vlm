@@ -1,0 +1,75 @@
+prompt,img,subject,true_activity,pred_activity,confidence,evidence,latency_s,input_tokens,output_tokens,error,true_distracted,pred_distracted,p_distracted,correct
+v1,img_92256.jpg,p064,safe_driving,talking_to_passenger,0.95,The driver is turned towards the passenger side and smiling while looking over.,1.6085729000005813,1241,46,,False,True,0.95,False
+v1,img_37011.jpg,p061,safe_driving,safe_driving,0.99,The driver has both hands positioned on the steering wheel and is facing forward.,1.3847792000015033,1241,45,,False,False,0.010000000000000009,True
+v1,img_79400.jpg,p061,safe_driving,safe_driving,0.99,The driver has both hands positioned on the steering wheel while looking forward.,1.4016130000018165,1241,44,,False,False,0.010000000000000009,True
+v1,img_84131.jpg,p064,safe_driving,safe_driving,0.95,The driver has both hands positioned on the steering wheel while looking forward.,2.3934169999993173,1241,44,,False,False,0.050000000000000044,True
+v1,img_10321.jpg,p050,safe_driving,safe_driving,0.99,The driver has both hands positioned on the steering wheel while looking forward.,1.1610820999994758,1241,44,,False,False,0.010000000000000009,True
+v1,img_76497.jpg,p051,safe_driving,safe_driving,0.99,The driver has both hands positioned on the steering wheel while looking forward.,1.6068025000022317,1241,44,,False,False,0.010000000000000009,True
+v1,img_4733.jpg,p061,safe_driving,safe_driving,0.99,The driver has both hands positioned on the steering wheel and appears focused on the road ahead.,1.305562400000781,1241,48,,False,False,0.010000000000000009,True
+v1,img_17634.jpg,p064,safe_driving,talking_to_passenger,0.95,The driver is turned towards the passenger side and speaking with an expressive expression while holding the steering wheel.,1.552552500001184,1241,52,,False,True,0.95,False
+v1,img_96517.jpg,p050,safe_driving,safe_driving,0.95,The driver has both hands positioned on the steering wheel while looking forward.,1.3718243000002985,1241,44,,False,False,0.050000000000000044,True
+v1,img_79138.jpg,p051,safe_driving,safe_driving,0.99,The driver has both hands placed on the steering wheel while looking straight ahead.,1.859017999999196,1241,45,,False,False,0.010000000000000009,True
+v1,img_42047.jpg,p050,texting_right,texting_right,0.98,The driver is holding a smartphone in her right hand and looking down at the screen while holding the steering wheel with her left hand.,1.4272375000000466,1241,57,,True,True,0.98,True
+v1,img_75249.jpg,p064,texting_right,texting_left,0.95,"The driver is holding a mobile phone in her left hand, looking at the screen instead of focusing on the road.",1.2971811999996135,1241,54,,True,True,0.95,False
+v1,img_18425.jpg,p064,texting_right,phone_right,0.95,The driver is holding a mobile phone in her right hand.,1.1994291999981215,1241,42,,True,True,0.95,False
+v1,img_21557.jpg,p064,phone_right,phone_right,0.99,The driver is holding a phone to her right ear with her right hand while holding the steering wheel with her left hand.,1.6524470999975165,1241,54,,True,True,0.99,True
+v1,img_80513.jpg,p050,phone_right,phone_right,0.98,The driver is holding a phone to her right ear.,1.3344090999999025,1241,41,,True,True,0.98,True
+v1,img_78419.jpg,p050,phone_right,phone_right,0.98,The driver is holding a phone to her right ear.,1.4008585999981733,1241,41,,True,True,0.98,True
+v1,img_68596.jpg,p050,texting_left,texting_left,0.98,The driver is holding and looking at a smartphone with her left hand while operating the vehicle.,1.2048407000002044,1241,49,,True,True,0.98,True
+v1,img_9244.jpg,p064,texting_left,texting_right,0.98,The driver is holding a smartphone in her right hand and looking down at the screen.,1.5332965000015975,1241,48,,True,True,0.98,False
+v1,img_12591.jpg,p064,texting_left,texting_right,0.95,The driver is holding and looking at a mobile phone with her right hand.,1.5094104000017978,1241,46,,True,True,0.95,False
+v1,img_33199.jpg,p064,phone_left,phone_left,0.99,The driver is holding a phone to her left ear with her left hand while driving with her right hand.,1.0336352000012994,1241,51,,True,True,0.99,True
+v1,img_4603.jpg,p051,phone_left,phone_right,0.99,The driver is holding a phone to his right ear while driving.,2.3751961999987543,1241,43,,True,True,0.99,False
+v1,img_59158.jpg,p051,phone_left,phone_right,0.99,The driver is holding a phone to his right ear while steering with his left hand.,1.206669299997884,1241,48,,True,True,0.99,False
+v1,img_16214.jpg,p061,operating_radio,operating_radio,0.95,The driver's right hand is extended toward the center console dashboard controls.,1.4803290999989258,1241,45,,True,True,0.95,True
+v1,img_6397.jpg,p050,operating_radio,operating_radio,0.95,The driver's right hand is reaching toward the center console dashboard controls.,1.3353048999997554,1241,45,,True,True,0.95,True
+v1,img_76908.jpg,p050,operating_radio,operating_radio,0.95,The driver's right hand is extended forward toward the center console controls while holding the steering wheel with the left hand.,1.5590247999971325,1241,54,,True,True,0.95,True
+v1,img_47712.jpg,p061,drinking,drinking,0.99,The driver is holding a cup to her mouth to drink while driving.,1.0828493000008166,1241,42,,True,True,0.99,True
+v1,img_58387.jpg,p050,drinking,drinking,0.99,The driver is holding a cup with her right hand while operating the vehicle.,1.1608971999994537,1241,43,,True,True,0.99,True
+v1,img_85533.jpg,p050,drinking,drinking,0.99,The driver is holding a coffee cup with both hands near her mouth.,1.3805068000001484,1241,42,,True,True,0.99,True
+v1,img_58314.jpg,p064,reaching_behind,talking_to_passenger,0.95,The driver is turned towards the right and looking in the direction of the passenger side camera.,1.3410397000006924,1241,50,,True,True,0.95,False
+v1,img_14581.jpg,p051,reaching_behind,safe_driving,0.95,The driver has both hands positioned on the steering wheel while looking forward.,1.4891182000028493,1241,44,,True,False,0.050000000000000044,False
+v1,img_16985.jpg,p051,reaching_behind,reaching_behind,0.95,The driver is turned around and reaching behind his seat.,1.1358556999985012,1241,41,,True,True,0.95,True
+v1,img_50134.jpg,p051,hair_and_makeup,hair_and_makeup,0.95,"The driver is holding his hand near his face and ear, touching his cheek while looking ahead.",1.4749597999980324,1241,51,,True,True,0.95,True
+v1,img_67581.jpg,p064,hair_and_makeup,hair_and_makeup,0.98,The driver has her right hand raised to touch her hair and face.,0.9112911000011081,1241,46,,True,True,0.98,True
+v1,img_69948.jpg,p064,hair_and_makeup,hair_and_makeup,0.95,The driver is touching her face with her right hand.,1.0186423000013747,1241,43,,True,True,0.95,True
+v1,img_75597.jpg,p061,talking_to_passenger,safe_driving,0.98,The driver has both hands on the steering wheel while looking ahead.,0.9725168000004487,1241,43,,True,False,0.020000000000000018,False
+v1,img_54146.jpg,p050,talking_to_passenger,talking_to_passenger,0.95,"The driver is turning her head and looking away from the road towards the right, appearing to speak to a passenger.",1.238303599999199,1241,55,,True,True,0.95,True
+v1,img_3845.jpg,p050,talking_to_passenger,safe_driving,0.95,The driver has both hands positioned on the steering wheel while looking forward.,1.32596950000152,1241,44,,True,False,0.050000000000000044,False
+v2,img_92256.jpg,p064,safe_driving,talking_to_passenger,0.95,The driver is smiling and looking toward the passenger side while keeping her hands on the steering wheel.,1.0957129999987956,1356,51,,False,True,0.95,False
+v2,img_37011.jpg,p061,safe_driving,safe_driving,0.99,The driver has both hands positioned properly on the steering wheel while looking forward.,0.7616452999973262,1356,45,,False,False,0.010000000000000009,True
+v2,img_79400.jpg,p061,safe_driving,safe_driving,0.99,The driver has both hands positioned on the steering wheel while looking forward.,0.8180279000007431,1356,44,,False,False,0.010000000000000009,True
+v2,img_84131.jpg,p064,safe_driving,safe_driving,0.95,The driver's hands are both positioned on the steering wheel while looking forward.,1.4064359000003606,1356,46,,False,False,0.050000000000000044,True
+v2,img_10321.jpg,p050,safe_driving,safe_driving,0.98,The driver has both hands positioned on the steering wheel while looking forward.,0.7353037000029872,1356,44,,False,False,0.020000000000000018,True
+v2,img_76497.jpg,p051,safe_driving,safe_driving,0.99,The driver has both hands positioned properly on the steering wheel while looking ahead.,0.656095300000743,1356,45,,False,False,0.010000000000000009,True
+v2,img_4733.jpg,p061,safe_driving,safe_driving,0.98,Both hands are positioned on the steering wheel while the driver looks straight ahead.,0.8975675000001502,1356,45,,False,False,0.020000000000000018,True
+v2,img_17634.jpg,p064,safe_driving,safe_driving,0.99,The driver has both hands on the steering wheel while looking forward.,0.9452939000002516,1356,43,,False,False,0.010000000000000009,True
+v2,img_96517.jpg,p050,safe_driving,safe_driving,0.95,Both hands are positioned on the steering wheel while the driver looks forward.,0.7179658000022755,1356,44,,False,False,0.050000000000000044,True
+v2,img_79138.jpg,p051,safe_driving,safe_driving,0.99,The driver has both hands positioned properly on the steering wheel while looking forward.,0.7455312000020058,1356,45,,False,False,0.010000000000000009,True
+v2,img_42047.jpg,p050,texting_right,texting_right,0.98,The driver is holding and looking down at a mobile phone with her right hand.,1.2249609000027704,1356,48,,True,True,0.98,True
+v2,img_75249.jpg,p064,texting_right,texting_right,0.98,The driver's right hand is holding and interacting with a mobile phone near her lap.,0.8541703000009875,1356,49,,True,True,0.98,True
+v2,img_18425.jpg,p064,texting_right,texting_right,0.95,The driver holds a mobile phone with her right hand while looking down at the screen.,0.9892781000016839,1356,48,,True,True,0.95,True
+v2,img_21557.jpg,p064,phone_right,phone_right,0.98,The driver is holding a phone to her right ear with her right hand.,0.9935425000003306,1356,45,,True,True,0.98,True
+v2,img_80513.jpg,p050,phone_right,phone_right,0.95,The driver is holding a phone to her right ear with her right hand.,0.9554806999985885,1356,45,,True,True,0.95,True
+v2,img_78419.jpg,p050,phone_right,phone_right,0.99,The driver is holding a phone to her right ear with her right hand.,0.8877513000006729,1356,45,,True,True,0.99,True
+v2,img_68596.jpg,p050,texting_left,texting_right,0.98,The driver is holding and looking down at a mobile phone with her right hand while operating the vehicle.,0.9032679999982065,1356,51,,True,True,0.98,False
+v2,img_9244.jpg,p064,texting_left,texting_right,0.98,The driver is holding and typing on a smartphone with her right hand.,0.9880186000009417,1356,45,,True,True,0.98,False
+v2,img_12591.jpg,p064,texting_left,texting_right,0.99,The driver's right hand is holding and looking at a smartphone.,0.6125783000024967,1356,37,,True,True,0.99,False
+v2,img_33199.jpg,p064,phone_left,phone_left,0.95,The driver is holding a mobile phone to her left ear with her left hand while steering with her right hand.,1.5404791000000841,1356,52,,True,True,0.95,True
+v2,img_4603.jpg,p051,phone_left,phone_right,0.98,The driver's right hand is holding a mobile phone directly against the right side of the head.,1.1220310000026075,1356,50,,True,True,0.98,False
+v2,img_59158.jpg,p051,phone_left,phone_right,0.98,The driver is holding a phone to his right ear.,0.6750815000013972,1356,41,,True,True,0.98,False
+v2,img_16214.jpg,p061,operating_radio,operating_radio,0.95,The driver's right hand is reaching out and touching the center console controls/radio panel.,0.9434212000014668,1356,49,,True,True,0.95,True
+v2,img_6397.jpg,p050,operating_radio,operating_radio,0.95,The driver's right hand is placed on the center console dashboard controls while driving.,0.6937813999975333,1356,48,,True,True,0.95,True
+v2,img_76908.jpg,p050,operating_radio,operating_radio,0.95,The driver's right hand is extended downward towards the center console and dashboard controls.,0.9704204000008758,1356,48,,True,True,0.95,True
+v2,img_47712.jpg,p061,drinking,drinking,0.99,The driver is holding a white cup to her mouth.,0.9424257999999099,1356,39,,True,True,0.99,True
+v2,img_58387.jpg,p050,drinking,drinking,0.99,The driver is holding a cup with her right hand while driving.,0.869071700002678,1356,41,,True,True,0.99,True
+v2,img_85533.jpg,p050,drinking,drinking,0.99,The driver is holding a coffee cup with both hands while driving.,0.8342865999984497,1356,41,,True,True,0.99,True
+v2,img_58314.jpg,p064,reaching_behind,safe_driving,0.98,The driver is holding the steering wheel with her hands while facing forward.,0.9239578999986406,1356,44,,True,False,0.020000000000000018,False
+v2,img_14581.jpg,p051,reaching_behind,safe_driving,0.98,The driver's right hand is gripping the steering wheel while looking forward.,0.6799701999989338,1356,45,,True,False,0.020000000000000018,False
+v2,img_16985.jpg,p051,reaching_behind,reaching_behind,0.95,The driver is turned around and reaching behind towards the back seat.,0.9367669000021124,1356,43,,True,True,0.95,True
+v2,img_50134.jpg,p051,hair_and_makeup,phone_left,0.95,The driver is holding a phone to his left ear with his left hand while keeping his right hand on the steering wheel.,0.9278790999997,1356,54,,True,True,0.95,False
+v2,img_67581.jpg,p064,hair_and_makeup,hair_and_makeup,0.95,The driver's right hand is raised to touch her hair near the right ear.,1.1073586999991676,1356,49,,True,True,0.95,True
+v2,img_69948.jpg,p064,hair_and_makeup,hair_and_makeup,0.95,The driver is touching her face with her right hand while looking away from the road.,0.9349178000011307,1356,49,,True,True,0.95,True
+v2,img_75597.jpg,p061,talking_to_passenger,safe_driving,0.99,Both hands are on the steering wheel and the driver is looking forward.,0.6434196000009251,1356,44,,True,False,0.010000000000000009,False
+v2,img_54146.jpg,p050,talking_to_passenger,talking_to_passenger,0.98,The driver is turned towards the passenger side and speaking while holding the steering wheel with her right hand.,1.1230990000003658,1356,52,,True,True,0.98,True
+v2,img_3845.jpg,p050,talking_to_passenger,safe_driving,0.95,The driver has both hands positioned on the steering wheel while looking forward.,0.9128372999985004,1356,44,,True,False,0.050000000000000044,False

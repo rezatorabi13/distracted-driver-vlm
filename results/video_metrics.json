@@ -1,0 +1,86 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "clip_seconds": 18,
+  "true_events": [
+    [
+      2,
+      6
+    ],
+    [
+      9,
+      13
+    ]
+  ],
+  "methods": {
+    "A: per-frame (raw)": {
+      "per_second_recall": 1.0,
+      "per_second_precision": 1.0,
+      "per_second_accuracy": 1.0,
+      "true_events": 2,
+      "predicted_events": 2,
+      "event_recall": 1.0,
+      "event_precision": 1.0,
+      "mean_onset_delay_s": 0.0,
+      "segments": [
+        [
+          2,
+          6
+        ],
+        [
+          9,
+          13
+        ]
+      ]
+    },
+    "A: per-frame + smoothing (w=3, min 2s)": {
+      "per_second_recall": 1.0,
+      "per_second_precision": 1.0,
+      "per_second_accuracy": 1.0,
+      "true_events": 2,
+      "predicted_events": 2,
+      "event_recall": 1.0,
+      "event_precision": 1.0,
+      "mean_onset_delay_s": 0.0,
+      "segments": [
+        [
+          2,
+          6
+        ],
+        [
+          9,
+          13
+        ]
+      ]
+    },
+    "B: native video": {
+      "per_second_recall": 1.0,
+      "per_second_precision": 0.889,
+      "per_second_accuracy": 0.944,
+      "true_events": 2,
+      "predicted_events": 2,
+      "event_recall": 1.0,
+      "event_precision": 1.0,
+      "mean_onset_delay_s": 0.0,
+      "segments": [
+        [
+          2,
+          7
+        ],
+        [
+          9,
+          13
+        ]
+      ]
+    }
+  },
+  "cost": {
+    "A_calls": 18,
+    "A_input_tokens": 24408,
+    "A_latency_s_total": 23.4,
+    "B_calls": 1,
+    "B_input_tokens": 1408,
+    "B_latency_s": 1.9,
+    "A_failed_frames": 0,
+    "B_failed": false
+  }
+}
