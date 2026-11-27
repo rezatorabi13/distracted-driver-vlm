@@ -1,5 +1,9 @@
 # Distracted-Driver Risk Detection: VLM + Telematics Fusion
 
+<p align="center">
+  <img src="Banner.png" alt="Distracted-Driver Risk Detection: VLM + Telematics Fusion" width="100%">
+</p>
+
 Detects **distracted near-misses** by fusing a vision-language model (Gemini) running on cabin-camera
 footage with vehicle telematics. The camera explains *why* something happened; the accelerometer says
 *whether* something happened. Together they turn a stream of noisy alerts into a short, prioritised
